@@ -98,29 +98,13 @@
     [
       ['--bg',colors.bg],['--panel',colors.panel],['--panel-2',colors.panel2],
       ['--text',colors.text],['--muted',colors.muted],['--line',colors.line],
-      ['--orange',colors.orange],['--orange-2',colors.orange2],
       ['--eco-earth',colors.earth],['--eco-sand',colors.sand],['--eco-grey',colors.grey],['--eco-red',colors.red]
     ].forEach(function(pair){
       var safe=safeColor(pair[1]);
       if(safe) root.setProperty(pair[0],safe);
     });
 
-    function fontName(value){
-      return ['DM Sans','Inter','Manrope','Space Grotesk'].indexOf(value)>=0?value:null;
-    }
-    var body=fontName(fonts.body), heading=fontName(fonts.heading);
-    if(body) root.setProperty('--font-body','"'+body+'",Arial,sans-serif');
-    if(heading) root.setProperty('--font-heading','"'+heading+'",Arial,sans-serif');
-    if(body) document.body.style.fontFamily='var(--font-body)';
-    if(heading) document.querySelectorAll('h1,h2,h3,h4,.brand-words,.brand-mark').forEach(function(n){n.style.fontFamily='var(--font-heading)';});
-    if(body && heading){
-      var families=Array.from(new Set([body,heading])).map(function(name){
-        return 'family='+encodeURIComponent(name).replace(/%20/g,'+')+':wght@400;500;600;700';
-      }).join('&');
-      var fontLink=document.getElementById('eco-dynamic-fonts');
-      if(!fontLink){fontLink=document.createElement('link');fontLink.id='eco-dynamic-fonts';fontLink.rel='stylesheet';document.head.appendChild(fontLink);}
-      fontLink.href='https://fonts.googleapis.com/css2?'+families+'&display=swap';
-    }
+    // Tipografía (Manrope) y naranja de marca (#D35D2A) quedan fijados en eco-brand.css; la configuración de Notion no los modifica.
 
     setText(document.querySelector('.brand-words'),brand.name||'ECO');
     var brandWords=document.querySelector('.brand-words');
@@ -144,15 +128,8 @@
 
     var primary=document.querySelector('.hero-actions .button-orange');
     if(primary){
-      primary.replaceChildren(document.createTextNode(hero.primaryLabel||'Conocé el colectivo '));
-      var arrow=document.createElement('span');arrow.textContent='↘';primary.appendChild(arrow);
+      primary.replaceChildren(document.createTextNode((hero.primaryLabel||'Conocé el colectivo').replace(/\s*[↗↘→↓↑]+\s*$/u,'')));
       primary.href=safeHref(hero.primaryUrl,'#artistas');
-    }
-    var secondary=document.querySelector('.hero-actions .text-link');
-    if(secondary){
-      secondary.replaceChildren(document.createTextNode(hero.secondaryLabel||'Escuchar música '));
-      var arrow2=document.createElement('span');arrow2.textContent='↗';secondary.appendChild(arrow2);
-      secondary.href=safeHref(hero.secondaryUrl,'#musica');
     }
     var heroImage=safeAsset(hero.imageUrl);
     var heroImg=document.querySelector('.hero-art > img');
@@ -160,7 +137,7 @@
 
     var sectionMap=[
       ['history','#historia'],['artists','#artistas'],['music','#musica'],
-      ['audiovisual','#audiovisual'],['news','#contenido-eco'],['team','#equipo'],['contact','#contacto']
+      ['audiovisual','#audiovisual'],['contact','#contacto']
     ];
     sectionMap.forEach(function(pair){setVisibility(pair[1],visibility[pair[0]]);});
 
@@ -198,7 +175,6 @@
     var artists=cfg.artists||{};
     setKicker('#artistas .section-kicker',artists);
     setHeading(document.querySelector('#artistas .section-heading h2'),artists.titleLine1,artists.titleLine2);
-    setDescriptionWithLink('#artistas .section-heading > p',artists.description,artists.directoryLabel,'artistas/','artistas/');
 
     var music=cfg.music||{};
     setKicker('#musica .section-kicker',music);
@@ -215,21 +191,12 @@
     setText(document.querySelector('.ov-intro p.large-copy'),audiovisual.lead);
     var avParas=document.querySelectorAll('.ov-intro > p:not(.ov-eyebrow)');
     if(avParas.length>1) setText(avParas[1],audiovisual.description);
-    var avButton=document.querySelector('.ov-actions .ov-cta');
-    if(avButton){
-      var buttonArrow=avButton.querySelector('span[aria-hidden="true"]');
-      var avButtonLabel=(audiovisual.buttonLabel||'Consultar un proyecto por WhatsApp').replace(/\s*[↗↘→]+$/u,'').trim();
-      avButton.replaceChildren(document.createTextNode(avButtonLabel+' '));
-      if(buttonArrow) avButton.appendChild(buttonArrow);
-      else {var newArrow=document.createElement('span');newArrow.setAttribute('aria-hidden','true');newArrow.textContent='↗';avButton.appendChild(newArrow);}
-      avButton.href=safeHref(audiovisual.buttonUrl,'https://wa.me/595972861717');
-    }
     var instagramLink=document.querySelector('.ov-actions .ov-instagram');
     if(instagramLink){
       var icon=instagramLink.querySelector('svg');
       instagramLink.replaceChildren();
       if(icon) instagramLink.appendChild(icon);
-      instagramLink.appendChild(document.createTextNode(audiovisual.instagramLabel||'Ver trabajos en Instagram '));
+      instagramLink.appendChild(document.createTextNode((audiovisual.instagramLabel||'Ver trabajos en Instagram').replace(/\s*[↗↘→↓↑]+\s*$/u,'')));
       instagramLink.href=safeHref(audiovisual.instagramUrl,'https://www.instagram.com/ov.audiovisual/');
     }
     var avImages=document.querySelectorAll('.ov-mosaic .ov-work img');

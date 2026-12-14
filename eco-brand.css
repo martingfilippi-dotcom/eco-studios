@@ -1,0 +1,91 @@
+/* ECO — capa de marca (kit ECO MUSIC BRAND): Manrope, naranja #D35D2A, logo "eco".
+   Se carga después de styles.css. Prioriza una página limpia, compacta y de recorrido corto. */
+
+@font-face{font-family:"Manrope";font-weight:400;font-style:normal;font-display:swap;src:url("assets/brand/fonts/Manrope-Regular.ttf") format("truetype")}
+@font-face{font-family:"Manrope";font-weight:500;font-style:normal;font-display:swap;src:url("assets/brand/fonts/Manrope-Medium.ttf") format("truetype")}
+@font-face{font-family:"Manrope";font-weight:600;font-style:normal;font-display:swap;src:url("assets/brand/fonts/Manrope-SemiBold.ttf") format("truetype")}
+@font-face{font-family:"Manrope";font-weight:700;font-style:normal;font-display:swap;src:url("assets/brand/fonts/Manrope-Bold.ttf") format("truetype")}
+@font-face{font-family:"Manrope";font-weight:800;font-style:normal;font-display:swap;src:url("assets/brand/fonts/Manrope-ExtraBold.ttf") format("truetype")}
+
+html:root{
+  /* styles.css fija un "naranja" beige con !important: la marca nueva lo reemplaza */
+  --orange:#D35D2A!important;
+  --orange-2:#E8743F!important;
+  --font-body:"Manrope",Arial,sans-serif;
+  --font-heading:"Manrope",Arial,sans-serif;
+}
+
+/* Una sola familia en toda la web (sobrescribe las reglas antiguas de DM Sans / Space Grotesk) */
+html body,html body *:not(svg):not(path){font-family:"Manrope",Arial,sans-serif!important}
+
+/* Logo */
+.brand{display:inline-flex;align-items:center;line-height:0}
+.brand img{display:block;height:22px;width:auto}
+.site-footer .brand img{height:20px}
+
+/* Cabecera: logo + Precios / Solicitudes */
+.site-header{height:64px}
+.main-nav{gap:clamp(18px,3vw,34px)}
+.main-nav a{font-size:13px;font-weight:600;letter-spacing:.02em;color:var(--text)}
+.main-nav a:hover{color:var(--orange-2)}
+
+/* Titulares: más firmes y menos redondeados, tamaños contenidos */
+h1,h2,h3{font-weight:800;letter-spacing:-.035em}
+h1{font-size:clamp(40px,6vw,76px);line-height:1;margin-bottom:18px}
+h2{font-size:clamp(28px,3.6vw,44px);line-height:1.05}
+h1 span,h2 span{color:var(--orange)}
+
+/* Hero compacto */
+.hero{min-height:0;padding:40px 24px 24px;gap:clamp(24px,4vw,56px)}
+.hero-art{min-height:320px;height:clamp(320px,34vw,430px)}
+.hero-lede{font-size:16px;max-width:460px;margin-bottom:22px}
+.hero-actions{gap:16px}
+
+/* Botones y acentos en naranja de marca (styles.css los fijaba en beige) */
+.button,.button-orange,.ov-cta{background:var(--orange)!important;border-color:var(--orange)!important;color:#fff!important;font-weight:700;border-radius:2px}
+.button:hover,.button-orange:hover,.ov-cta:hover{background:var(--orange-2)!important;border-color:var(--orange-2)!important}
+.text-link{color:var(--orange-2)!important;font-weight:700}
+h1 span,h2 span,h3 span,.hero h1 span,.intro h2 span{color:var(--orange)!important}
+.ov-instagram,.ov-instagram svg{color:var(--orange-2)!important}
+
+/* Secciones: menos aire para que entre más por pantalla */
+.section-pad{padding-top:clamp(40px,5vw,64px);padding-bottom:clamp(40px,5vw,64px)}
+.section-heading{padding:0 0 24px;align-items:center}
+.section-heading>p{font-size:14px}
+.intro-grid{gap:24px}
+.large-copy{font-size:18px}
+
+/* Rejillas más densas */
+.artist-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 14px}
+.artist-photo{aspect-ratio:1/1.08}
+.artist-meta{flex-direction:column;align-items:flex-start;gap:8px}
+.artist-meta h3{font-size:clamp(12px,1.25vw,15px);letter-spacing:0;overflow-wrap:normal;word-break:normal;white-space:nowrap}
+.release-grid{gap:12px}
+.release-main{min-height:0;aspect-ratio:auto}
+.release-card:not(.release-main){min-height:0}
+.ov-hero{gap:clamp(20px,4vw,48px)}
+.ov-services{margin-top:32px}
+.ov-featured{margin-top:36px}
+.ov-video iframe{max-height:420px}
+
+/* Contacto: un solo lugar */
+.contact-title{margin:0 0 20px}
+.contact-grid{padding-top:0;grid-template-columns:1fr;gap:0}
+.official-contact-list{max-width:620px}
+
+/* Pie mínimo */
+.site-footer{grid-template-columns:auto 1fr;padding-top:20px;padding-bottom:20px}
+.site-footer .copyright{justify-self:end;font-size:11px;color:var(--muted)}
+
+/* Sin flechas decorativas */
+.photo-arrow,.ov-service-mark,.back-top,.hero-foot{display:none!important}
+
+@media(max-width:640px){
+  .site-header{height:58px}
+  .brand img{height:19px}
+  .hero{padding-top:28px}
+  .hero-art{min-height:240px;height:260px}
+  h1{font-size:clamp(36px,11vw,48px)}
+  .site-footer{grid-template-columns:1fr;gap:10px}
+  .site-footer .copyright{justify-self:start}
+}
