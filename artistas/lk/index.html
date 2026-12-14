@@ -26,10 +26,10 @@
 .social .platform-icon{display:block;width:22px;height:22px;flex:0 0 auto}
 .social-youtube .platform-icon{color:#ff4545}.social-spotify .platform-icon{color:#1ed760}.social-apple .platform-icon{color:#f5f2eb}.social-instagram .platform-icon{color:#ff77ad}.social-soundcloud .platform-icon{color:#ff6a00}
 @media(max-width:680px){.socials{gap:9px}.social{min-height:49px;padding:11px 13px;gap:9px;font-size:12px}.social .platform-icon{width:20px;height:20px}}
-</style></head>
+</style><link rel="stylesheet" href="../../eco-brand.css?v=20261214-minimal"></head>
 <body class="artist-page">
 <header class="site-header">
-  <a class="brand" href="../../" aria-label="ECO Studios inicio"><span class="brand-mark">E</span><span class="brand-words">ECO<span>STUDIOS</span></span></a>
+  <a class="brand" href="../../" aria-label="eco, inicio"><img src="../../assets/brand/eco-blanco.png" alt="eco" width="900" height="423"></a>
   <a class="back-to-communities" href="../">ARTISTAS ↗</a>
 </header>
 <main class="artist-shell">
@@ -55,7 +55,7 @@
       <a href="https://www.instagram.com/luisferkeim?xtok=MTlzNXFtd3U2M2xsYQ==" target="_blank" rel="noopener noreferrer">Instagram oficial ↗</a>
     </div>
   </section>
-  <footer class="foot"><span>ECO STUDIOS · PARAGUAY</span><a href="../../#artistas">← Volver a todos los artistas</a><a href="../../#contacto">Booking & contacto ↗</a></footer>
+  <section class="tracks" id="temas" hidden><h2>Temas</h2><div class="track-grid"></div></section><footer class="foot"><span>ECO STUDIOS · PARAGUAY</span><a href="../../#artistas">← Volver a todos los artistas</a><a href="../../#contacto">Booking & contacto ↗</a></footer>
 </main>
 <script>
 (function(){
@@ -85,5 +85,5 @@
 })();
 </script>
 <script src="../../scripts/artist-profile-sync.js?v=20261026-contact-icons-v10" defer></script><script src="../../site-config.js?v=20261026-contact-icons-v10" defer></script>
-</body>
+<dialog id="track-dialog" aria-labelledby="track-dialog-title"></dialog><script src="../../scripts/artist-tracks.js?v=20261214-temas" defer></script></body>
 </html>

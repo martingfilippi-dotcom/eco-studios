@@ -1,0 +1,792 @@
+{
+ "schemaVersion": 1,
+ "source": "apple-music+deezer",
+ "generated": "2026-12-14",
+ "artists": {
+  "ascarza": [
+   {
+    "title": "Madrid",
+    "album": "Madrid - Single",
+    "year": "2026",
+    "released": "2026-12-10",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/a3/a4/a9a3a426-6e8b-cfc4-4f97-da4acec134b4/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/madrid/6841780003?i=6841780004",
+    "deezer": "https://www.deezer.com/track/4451387401"
+   },
+   {
+    "title": "Concordia",
+    "album": "Concordia - Single",
+    "year": "2026",
+    "released": "2026-10-28",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a6/c8/85/a6c8856d-8957-888a-7051-a1670893b5d2/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/concordia/6824098129?i=6824098253",
+    "deezer": "https://www.deezer.com/track/4354759752"
+   },
+   {
+    "title": "F.A.I.E",
+    "album": "F.A.I.E - Single",
+    "year": "2026",
+    "released": "2026-09-09",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1b/0b/3a/1b0b3acf-fdaf-1a11-38cb-e472bfb396be/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/f-a-i-e/6807516791?i=6807517062"
+   },
+   {
+    "title": "Mi Amá",
+    "album": "Unos Corriditos - Single",
+    "year": "2026",
+    "released": "2026-07-23",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5d/11/96/5d1196aa-f89e-4188-5478-f37f58eaa695/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/mi-am%C3%A1/6791344244?i=6791344246"
+   },
+   {
+    "title": "Los Fajos",
+    "album": "Unos Corriditos - Single",
+    "year": "2026",
+    "released": "2026-07-23",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5d/11/96/5d1196aa-f89e-4188-5478-f37f58eaa695/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/los-fajos/6791344244?i=6791344247",
+    "deezer": "https://www.deezer.com/track/4156738012"
+   },
+   {
+    "title": "Un Corridito",
+    "album": "Unos Corriditos - Single",
+    "year": "2026",
+    "released": "2026-07-23",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5d/11/96/5d1196aa-f89e-4188-5478-f37f58eaa695/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/un-corridito/6791344244?i=6791344245",
+    "deezer": "https://www.deezer.com/track/4156737992"
+   },
+   {
+    "title": "T.O.A",
+    "album": "T.O.A - Single",
+    "year": "2026",
+    "released": "2026-05-28",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/47/58/1b/47581ba1-b366-df8b-153d-daa77e6bf4d0/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/t-o-a/6771494546?i=6771494547"
+   },
+   {
+    "title": "Luulu",
+    "album": "Después del Sol",
+    "year": "2026",
+    "released": "2026-02-01",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/93/c3/23/93c323df-e1cf-0b38-5fdf-e9054e8ababa/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/luulu/1872522058?i=1872522353",
+    "deezer": "https://www.deezer.com/track/3807225042"
+   },
+   {
+    "title": "Cómo?",
+    "album": "Después del Sol",
+    "year": "2026",
+    "released": "2026-02-01",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/93/c3/23/93c323df-e1cf-0b38-5fdf-e9054e8ababa/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/c%C3%B3mo/1872522058?i=1872522344"
+   },
+   {
+    "title": "Show Your Fyah",
+    "album": "Después del Sol",
+    "year": "2026",
+    "released": "2026-02-01",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/93/c3/23/93c323df-e1cf-0b38-5fdf-e9054e8ababa/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/show-your-fyah/1872522058?i=1872522347",
+    "deezer": "https://www.deezer.com/track/3807225022"
+   },
+   {
+    "title": "Alask",
+    "album": "Después del Sol",
+    "year": "2026",
+    "released": "2026-02-01",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/93/c3/23/93c323df-e1cf-0b38-5fdf-e9054e8ababa/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/alask/1872522058?i=1872522350",
+    "deezer": "https://www.deezer.com/track/3807225032"
+   },
+   {
+    "title": "Tírate",
+    "album": "Después del Sol",
+    "year": "2026",
+    "released": "2026-02-01",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/93/c3/23/93c323df-e1cf-0b38-5fdf-e9054e8ababa/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/t%C3%ADrate/1872522058?i=1872522061",
+    "deezer": "https://www.deezer.com/track/3807224952"
+   },
+   {
+    "title": "Dembow",
+    "album": "Después del Sol",
+    "year": "2026",
+    "released": "2026-02-01",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/93/c3/23/93c323df-e1cf-0b38-5fdf-e9054e8ababa/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/dembow/1872522058?i=1872522345",
+    "deezer": "https://www.deezer.com/track/3807225012"
+   },
+   {
+    "title": "Después del Sol",
+    "album": "Después del Sol",
+    "year": "2026",
+    "released": "2026-02-01",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/93/c3/23/93c323df-e1cf-0b38-5fdf-e9054e8ababa/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/despu%C3%A9s-del-sol/1872522058?i=1872522357"
+   },
+   {
+    "title": "Picasso",
+    "album": "Después del Sol",
+    "year": "2026",
+    "released": "2026-02-01",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/93/c3/23/93c323df-e1cf-0b38-5fdf-e9054e8ababa/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/picasso/1872522058?i=1872522339",
+    "deezer": "https://www.deezer.com/track/3807224982"
+   },
+   {
+    "title": "Interludio",
+    "album": "Después del Sol",
+    "year": "2026",
+    "released": "2026-02-01",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/93/c3/23/93c323df-e1cf-0b38-5fdf-e9054e8ababa/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/interludio/1872522058?i=1872522338",
+    "deezer": "https://www.deezer.com/track/3807224972"
+   },
+   {
+    "title": "Rivera Maya",
+    "album": "Después del Sol",
+    "year": "2026",
+    "released": "2026-02-01",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/93/c3/23/93c323df-e1cf-0b38-5fdf-e9054e8ababa/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/rivera-maya/1872522058?i=1872522337",
+    "deezer": "https://www.deezer.com/track/3807224962"
+   },
+   {
+    "title": "Una Vez Más",
+    "album": "Después del Sol",
+    "year": "2026",
+    "released": "2026-02-01",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/93/c3/23/93c323df-e1cf-0b38-5fdf-e9054e8ababa/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/una-vez-m%C3%A1s/1872522058?i=1872522341",
+    "deezer": "https://www.deezer.com/track/3807224992"
+   },
+   {
+    "title": "Gitano",
+    "album": "Gitano - Single",
+    "year": "2025",
+    "released": "2025-11-27",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ad/d0/47/add04728-03de-386f-45d0-988aeb2cd5aa/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/gitano/1855076318?i=1855076327",
+    "deezer": "https://www.deezer.com/track/3671926702"
+   },
+   {
+    "title": "Brickell",
+    "album": "Brickell - Single",
+    "year": "2025",
+    "released": "2025-11-04",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/59/10/3f/59103f3f-0c44-ace0-a2bb-c71de5aa410a/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/brickell/1851094935?i=1851094936",
+    "deezer": "https://www.deezer.com/track/3640172552"
+   },
+   {
+    "title": "Benzo",
+    "album": "Benzo - Single",
+    "year": "2025",
+    "released": "2025-09-03",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/47/06/894706c4-3e28-58d9-77c7-aef7e1ae9671/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/benzo/1836051883?i=1836051884",
+    "deezer": "https://www.deezer.com/track/3534123841"
+   },
+   {
+    "title": "Twentythree",
+    "album": "Twentythree - Single",
+    "year": "2025",
+    "released": "2025-07-26",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/80/e7/a8/80e7a80b-4b89-c9ca-1f93-37b33a8bb6f0/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/twentythree/1829463078?i=1829463079",
+    "deezer": "https://www.deezer.com/track/3480881851"
+   },
+   {
+    "title": "Heavyweight",
+    "album": "Heavyweight - Single",
+    "year": "2025",
+    "released": "2025-07-19",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4e/35/60/4e35603a-7307-41a8-8afb-90c878241781/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/heavyweight/1827578401?i=1827578402",
+    "deezer": "https://www.deezer.com/track/3467575311"
+   },
+   {
+    "title": "Final (Live)",
+    "album": "Eco Live At Black Mango (Live)",
+    "year": "2025",
+    "released": "2025-06-05",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d1/9d/7d/d19d7d0a-0d22-eda8-9a62-11509c6925a7/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/final-live/1822286569?i=1822286758"
+   },
+   {
+    "title": "Firenze (Live)",
+    "album": "Eco Live At Black Mango (Live)",
+    "year": "2025",
+    "released": "2025-06-05",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d1/9d/7d/d19d7d0a-0d22-eda8-9a62-11509c6925a7/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/firenze-live/1822286569?i=1822286756"
+   },
+   {
+    "title": "Gitano - En Vivo (Live)",
+    "album": "Eco Live At Black Mango (Live)",
+    "year": "2025",
+    "released": "2025-06-05",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d1/9d/7d/d19d7d0a-0d22-eda8-9a62-11509c6925a7/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/gitano-en-vivo-live/1822286569?i=1822286759"
+   },
+   {
+    "title": "Daytona (Live)",
+    "album": "Eco Live At Black Mango (Live)",
+    "year": "2025",
+    "released": "2025-06-05",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d1/9d/7d/d19d7d0a-0d22-eda8-9a62-11509c6925a7/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/daytona-live/1822286569?i=1822286754"
+   },
+   {
+    "title": "F I N a L",
+    "album": "QPVS - EP",
+    "year": "2025",
+    "released": "2025-05-18",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/70/76/ee/7076eed5-3365-5ebe-e906-b26796ac5622/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/f-i-n-a-l/1812536121?i=1812536126"
+   },
+   {
+    "title": "B A R C E L O N A",
+    "album": "B A R C E L O N A - Single",
+    "year": "2025",
+    "released": "2025-05-08",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f5/81/f6/f581f6df-1192-2ab6-52eb-f13ab4a0f3a7/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/b-a-r-c-e-l-o-n-a/1812523265?i=1812523266",
+    "deezer": "https://www.deezer.com/track/3353263701"
+   },
+   {
+    "title": "P A S A J E R A",
+    "album": "P A S A J E R A - Single",
+    "year": "2025",
+    "released": "2025-01-30",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/36/de/d1/36ded141-4eb4-e0fa-1c77-7d84ce3052ef/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/p-a-s-a-j-e-r-a/1792949196?i=1792949197",
+    "deezer": "https://www.deezer.com/track/3206065271"
+   },
+   {
+    "title": "F I R E N Z E",
+    "album": "F I R E N Z E - Single",
+    "year": "2024",
+    "released": "2024-12-19",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1a/1e/4e/1a1e4eae-c1c6-3350-d524-6d1da8ac486d/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/f-i-r-e-n-z-e/1784545739?i=1784545740"
+   },
+   {
+    "title": "Flashback",
+    "album": "Flashback - Single",
+    "year": "2024",
+    "released": "2024-10-24",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/97/d2/9c/97d29ca7-40c4-2226-dedd-a6847193e7e8/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/flashback/1773112736?i=1773112737",
+    "deezer": "https://www.deezer.com/track/3038157601"
+   },
+   {
+    "title": "Price",
+    "album": "Price - Single",
+    "year": "2024",
+    "released": "2024-10-01",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/11/02/c2/1102c2ed-4de1-076d-3704-468c195cb52b/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/price/1772003847?i=1772003848",
+    "deezer": "https://www.deezer.com/track/3031300891"
+   },
+   {
+    "title": "Jetski",
+    "album": "Jetski - Single",
+    "year": "2024",
+    "released": "2024-08-15",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b3/a4/4b/b3a44bc2-8512-27da-b6c9-248e6e613d50/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/jetski/1761592319?i=1761592320",
+    "deezer": "https://www.deezer.com/track/2937586591"
+   },
+   {
+    "title": "Testigo",
+    "album": "Testigo - Single",
+    "year": "2024",
+    "released": "2024-02-19",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/c2/59/cc/c259ccda-3c00-a7ba-efd5-102dfc6f20f1/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/testigo/1732683558?i=1732683559",
+    "deezer": "https://www.deezer.com/track/2675170802"
+   },
+   {
+    "title": "MMV",
+    "album": "MMV - Single",
+    "year": "2024",
+    "released": "2024-01-17",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c7/cd/39/c7cd39b6-2e40-a622-a37c-a3d00fb323ee/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/mmv/1726945703?i=1726945705",
+    "deezer": "https://www.deezer.com/track/2626663172"
+   },
+   {
+    "title": "Rola",
+    "album": "Rola - Single",
+    "year": "2024",
+    "released": "2024-01-03",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c0/2b/38/c02b3810-1020-3400-12ca-30e2ac2250bb/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/rola/1724525933?i=1724525934"
+   },
+   {
+    "title": "De Lejos en la Disco",
+    "album": "De Lejos en la Disco - Single",
+    "year": "2023",
+    "released": "2023-11-27",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/9a/cd/d3/9acdd35c-b605-09db-95f9-749a3cd21cf5/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/de-lejos-en-la-disco/1720171289?i=1720171290",
+    "deezer": "https://www.deezer.com/track/2545189541"
+   },
+   {
+    "title": "El Tiempo (feat. Ascarza)",
+    "album": "El Tiempo (feat. Ascarza) - Single",
+    "year": "2023",
+    "released": "2023-10-10",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5d/38/01/5d38018c-d9f9-6598-117d-b1fbbb0b1ef6/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/el-tiempo-feat-ascarza/1708595399?i=1708595400"
+   },
+   {
+    "title": "Luna",
+    "album": "Luna - Single",
+    "year": "2023",
+    "released": "2023-08-21",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/cb/69/a7/cb69a711-d198-e83e-0b7f-843521bbd8ea/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/luna/1703930699?i=1703930700"
+   },
+   {
+    "title": "Nairobi",
+    "album": "Nairobi - Single",
+    "year": "2023",
+    "released": "2023-07-20",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c7/ef/b6/c7efb6f2-2391-3293-1e12-f2c29a762045/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/nairobi/1703718614?i=1703718615",
+    "deezer": "https://www.deezer.com/track/2352347745"
+   },
+   {
+    "title": "A Dos",
+    "album": "A Dos - Single",
+    "year": "2023",
+    "released": "2023-05-24",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d4/8d/20/d48d20bf-2277-1c6e-5a48-dd0e5d5f78c6/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/a-dos/1688614749?i=1688614750"
+   },
+   {
+    "title": "Dos Tragos",
+    "album": "Dos Tragos - Single",
+    "year": "2023",
+    "released": "2023-02-06",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/09/71/97/097197ef-49c4-f86c-cfb7-343ea7c62451/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/dos-tragos/1671470664?i=1671470665",
+    "deezer": "https://www.deezer.com/track/2147175067"
+   },
+   {
+    "title": "Viejos Tiempos",
+    "album": "Viejos Tiempos - Single",
+    "year": "2022",
+    "released": "2022-08-24",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/df/49/91/df49919a-751f-c3ae-bb4c-684c0ee29e6d/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/viejos-tiempos/1641807143?i=1641807144"
+   },
+   {
+    "title": "Dejavu",
+    "album": "Dejavu - Single",
+    "year": "2022",
+    "released": "2022-07-11",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/3c/04/bd/3c04bd51-d0e6-d445-0434-d091dc29c4cb/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/dejavu/1634283718?i=1634283719"
+   },
+   {
+    "title": "Dañino",
+    "album": "Dañino - Single",
+    "year": "2022",
+    "released": "2022-06-09",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e1/34/e8/e134e8a9-bea2-94a1-74a4-ca0a1ae33438/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/da%C3%B1ino/1628665510?i=1628665511"
+   },
+   {
+    "title": "Ojos Brillantes",
+    "album": "Ojos Brillantes - Single",
+    "year": "2021",
+    "released": "2021-10-27",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/bb/3d/c4/bb3dc400-8080-d764-f95f-92baefdf7dcb/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/ojos-brillantes/1589552775?i=1589552776"
+   }
+  ],
+  "lilmartincho": [
+   {
+    "title": "Nubes Negras",
+    "album": "Nubes Negras - Single",
+    "year": "2025",
+    "released": "2025-07-27",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6a/fa/02/6afa0267-6ee9-2164-70d4-4208b7982090/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/nubes-negras/1827936483?i=1827936484",
+    "deezer": "https://www.deezer.com/track/3466960101"
+   },
+   {
+    "title": "Localizarte",
+    "album": "Localizarte - Single",
+    "year": "2024",
+    "released": "2024-03-12",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/34/a4/3b/34a43b3c-33b7-617f-78ad-d906b5f95c45/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/localizarte/1737614621?i=1737614622",
+    "deezer": "https://www.deezer.com/track/2701871992"
+   },
+   {
+    "title": "Fino y Fernet",
+    "album": "Fino y Fernet - Single",
+    "year": "2024",
+    "released": "2024-02-29",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/fa/c3/3d/fac33d65-50b3-179e-23a8-d74ab6b8ee13/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/fino-y-fernet/1733123147?i=1733123149",
+    "deezer": "https://www.deezer.com/track/2679221492"
+   },
+   {
+    "title": "Money & Trap",
+    "album": "Money & Trap - Single",
+    "year": "2023",
+    "released": "2023-08-03",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/76/49/38/76493870-14b6-ff3e-4ad1-fb29c6e5d6f7/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/money-trap/1700692969?i=1700692970",
+    "deezer": "https://www.deezer.com/track/2393450455"
+   },
+   {
+    "title": "La Curiosidad",
+    "album": "La Curiosidad - Single",
+    "year": "2023",
+    "released": "2023-04-20",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/64/2a/d8/642ad830-5ef2-fc13-53c3-5623c4099aa3/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/la-curiosidad/1683433219?i=1683433222",
+    "deezer": "https://www.deezer.com/track/2246827377"
+   }
+  ],
+  "fedou": [
+   {
+    "title": "Gitano",
+    "album": "Gitano - Single",
+    "year": "2025",
+    "released": "2025-11-27",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ad/d0/47/add04728-03de-386f-45d0-988aeb2cd5aa/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/gitano/1855076318?i=1855076327"
+   },
+   {
+    "title": "Firenze (Live)",
+    "album": "Eco Live At Black Mango (Live)",
+    "year": "2025",
+    "released": "2025-06-05",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d1/9d/7d/d19d7d0a-0d22-eda8-9a62-11509c6925a7/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/firenze-live/1822286569?i=1822286756"
+   },
+   {
+    "title": "I.D.G.A.F (Live)",
+    "album": "Eco Live At Black Mango (Live)",
+    "year": "2025",
+    "released": "2025-06-05",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d1/9d/7d/d19d7d0a-0d22-eda8-9a62-11509c6925a7/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/i-d-g-a-f-live/1822286569?i=1822286788"
+   },
+   {
+    "title": "Gitano - En Vivo (Live)",
+    "album": "Eco Live At Black Mango (Live)",
+    "year": "2025",
+    "released": "2025-06-05",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d1/9d/7d/d19d7d0a-0d22-eda8-9a62-11509c6925a7/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/gitano-en-vivo-live/1822286569?i=1822286759"
+   },
+   {
+    "title": "Eco Session #2 - Fedou",
+    "album": "Eco Session #2 - Fedou - Single",
+    "year": "2025",
+    "released": "2025-01-21",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/18/a8/1b/18a81b31-bb37-70d6-7cfb-dc84155b3132/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/eco-session-2-fedou/1793214011?i=1793214012"
+   },
+   {
+    "title": "F I R E N Z E",
+    "album": "F I R E N Z E - Single",
+    "year": "2024",
+    "released": "2024-12-19",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1a/1e/4e/1a1e4eae-c1c6-3350-d524-6d1da8ac486d/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/f-i-r-e-n-z-e/1784545739?i=1784545740",
+    "deezer": "https://www.deezer.com/track/3136467741"
+   },
+   {
+    "title": "Huyendo",
+    "album": "Huyendo - Single",
+    "year": "2024",
+    "released": "2024-06-23",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/31/38/16/3138162e-5d08-f162-1603-8c63b04aee34/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/huyendo/1752514887?i=1752514888",
+    "deezer": "https://www.deezer.com/track/2851005662"
+   },
+   {
+    "title": "CABARET",
+    "album": "CABARET - Single",
+    "year": "2024",
+    "released": "2024-03-31",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/67/71/db/6771dbdc-975c-4e6d-de7f-819428f8e2f2/7577.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/cabaret/1738966766?i=1738966782"
+   },
+   {
+    "title": "Testigo",
+    "album": "Testigo - Single",
+    "year": "2024",
+    "released": "2024-02-19",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/c2/59/cc/c259ccda-3c00-a7ba-efd5-102dfc6f20f1/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/testigo/1732683558?i=1732683559"
+   },
+   {
+    "title": "Dejémoslo Así",
+    "album": "Dejémoslo Así - Single",
+    "year": "2023",
+    "released": "2023-12-19",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/69/3b/cb/693bcb99-bfc5-e39b-3969-53d8b1fcfc9f/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/dej%C3%A9moslo-as%C3%AD/1722288462?i=1722288463",
+    "deezer": "https://www.deezer.com/track/2593528322"
+   },
+   {
+    "title": "En un Abismo",
+    "album": "En un Abismo - Single",
+    "year": "2023",
+    "released": "2023-11-01",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0d/b5/2b/0db52b88-c032-b411-9440-78960ba41efb/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/en-un-abismo/1714176921?i=1714176922",
+    "deezer": "https://www.deezer.com/track/2519975841"
+   },
+   {
+    "title": "Voy Sin Responder (feat. STRI NW)",
+    "album": "Voy Sin Responder (feat. STRI NW) - Single",
+    "year": "2023",
+    "released": "2023-08-23",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c0/34/24/c034241a-6601-e6b4-eebf-49e5de356ac0/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/voy-sin-responder-feat-stri-nw/1702713645?i=1702713856"
+   },
+   {
+    "title": "Cadenas",
+    "album": "Encontrándome - EP",
+    "year": "2023",
+    "released": "2023-07-23",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b4/dc/12/b4dc1262-764f-0a6c-a6d7-749d58d3df3a/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/cadenas/1698368458?i=1698368462",
+    "deezer": "https://www.deezer.com/track/2374494985"
+   },
+   {
+    "title": "Otra Vez",
+    "album": "Encontrándome - EP",
+    "year": "2023",
+    "released": "2023-07-23",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b4/dc/12/b4dc1262-764f-0a6c-a6d7-749d58d3df3a/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/otra-vez/1698368458?i=1698368461",
+    "deezer": "https://www.deezer.com/track/2374494975"
+   },
+   {
+    "title": "Mi Lado Oculto",
+    "album": "Encontrándome - EP",
+    "year": "2023",
+    "released": "2023-07-23",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b4/dc/12/b4dc1262-764f-0a6c-a6d7-749d58d3df3a/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/mi-lado-oculto/1698368458?i=1698368459",
+    "deezer": "https://www.deezer.com/track/2374494955"
+   },
+   {
+    "title": "Noche Fría",
+    "album": "Encontrándome - EP",
+    "year": "2023",
+    "released": "2023-07-23",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b4/dc/12/b4dc1262-764f-0a6c-a6d7-749d58d3df3a/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/noche-fr%C3%ADa/1698368458?i=1698368460",
+    "deezer": "https://www.deezer.com/track/2374494965"
+   },
+   {
+    "title": "A Dos",
+    "album": "A Dos - Single",
+    "year": "2023",
+    "released": "2023-05-24",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d4/8d/20/d48d20bf-2277-1c6e-5a48-dd0e5d5f78c6/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/a-dos/1688614749?i=1688614750",
+    "deezer": "https://www.deezer.com/track/2290708285"
+   },
+   {
+    "title": "Espectador",
+    "album": "Espectador - Single",
+    "year": "2023",
+    "released": "2023-04-23",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/1a/87/82/1a87824e-6561-85d2-bf96-146f442dc9e0/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/espectador/1683519005?i=1683519006",
+    "deezer": "https://www.deezer.com/track/2247616007"
+   },
+   {
+    "title": "¿Cuantas Tienen Que Pasar?",
+    "album": "¿Cuantas Tienen Que Pasar? - Single",
+    "year": "2023",
+    "released": "2023-03-15",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/25/7e/2f/257e2f09-23ca-3fa7-d053-8559af004ea7/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/cuantas-tienen-que-pasar/1677804007?i=1677804008",
+    "deezer": "https://www.deezer.com/track/2193645267"
+   },
+   {
+    "title": "Yin & Yang",
+    "album": "Yin & Yang - Single",
+    "year": "2023",
+    "released": "2023-02-13",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a0/af/32/a0af32b8-a42f-5957-b606-703f5d671d98/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/yin-yang/1673634357?i=1673634360",
+    "deezer": "https://www.deezer.com/track/2159301267"
+   }
+  ],
+  "colki": [
+   {
+    "title": "LOKA",
+    "album": "LOKA - Single",
+    "year": "2026",
+    "released": "2026-10-30",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/84/79/d8/8479d8a7-d678-418f-9dd3-ef61be035155/51138.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/loka/6823670142?i=6823670147",
+    "deezer": "https://www.deezer.com/track/4348490272"
+   },
+   {
+    "title": "Final (Live)",
+    "album": "Eco Live At Black Mango (Live)",
+    "year": "2025",
+    "released": "2025-06-05",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d1/9d/7d/d19d7d0a-0d22-eda8-9a62-11509c6925a7/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/final-live/1822286569?i=1822286758"
+   },
+   {
+    "title": "Interludio (Live)",
+    "album": "Eco Live At Black Mango (Live)",
+    "year": "2025",
+    "released": "2025-06-05",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d1/9d/7d/d19d7d0a-0d22-eda8-9a62-11509c6925a7/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/interludio-live/1822286569?i=1822286755"
+   },
+   {
+    "title": "Eco (Live)",
+    "album": "Eco Live At Black Mango (Live)",
+    "year": "2025",
+    "released": "2025-06-05",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d1/9d/7d/d19d7d0a-0d22-eda8-9a62-11509c6925a7/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/eco-live/1822286569?i=1822286760"
+   },
+   {
+    "title": "Si Llega el Dinero (Live)",
+    "album": "Eco Live At Black Mango (Live)",
+    "year": "2025",
+    "released": "2025-06-05",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d1/9d/7d/d19d7d0a-0d22-eda8-9a62-11509c6925a7/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/si-llega-el-dinero-live/1822286569?i=1822286570"
+   },
+   {
+    "title": "E C O",
+    "album": "QPVS - EP",
+    "year": "2025",
+    "released": "2025-05-18",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/70/76/ee/7076eed5-3365-5ebe-e906-b26796ac5622/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/e-c-o/1812536121?i=1812536123",
+    "deezer": "https://www.deezer.com/track/3353337581"
+   },
+   {
+    "title": "C I N T a P e R D I D A",
+    "album": "QPVS - EP",
+    "year": "2025",
+    "released": "2025-05-18",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/70/76/ee/7076eed5-3365-5ebe-e906-b26796ac5622/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/c-i-n-t-a-p-e-r-d-i-d-a/1812536121?i=1812536125",
+    "deezer": "https://www.deezer.com/track/3353337601"
+   },
+   {
+    "title": "I N T e R L U D I O",
+    "album": "QPVS - EP",
+    "year": "2025",
+    "released": "2025-05-18",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/70/76/ee/7076eed5-3365-5ebe-e906-b26796ac5622/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/i-n-t-e-r-l-u-d-i-o/1812536121?i=1812536124",
+    "deezer": "https://www.deezer.com/track/3353337591"
+   },
+   {
+    "title": "S I L L e G a e L D I N e R O",
+    "album": "QPVS - EP",
+    "year": "2025",
+    "released": "2025-05-18",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/70/76/ee/7076eed5-3365-5ebe-e906-b26796ac5622/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/s-i-l-l-e-g-a-e-l-d-i-n-e-r-o/1812536121?i=1812536122",
+    "deezer": "https://www.deezer.com/track/3353337571"
+   },
+   {
+    "title": "F I N a L",
+    "album": "QPVS - EP",
+    "year": "2025",
+    "released": "2025-05-18",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/70/76/ee/7076eed5-3365-5ebe-e906-b26796ac5622/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/f-i-n-a-l/1812536121?i=1812536126"
+   },
+   {
+    "title": "69",
+    "album": "69 - Single",
+    "year": "2025",
+    "released": "2025-04-17",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e5/8e/4f/e58e4fad-ed75-4542-a2d9-87edb09bc7f1/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/69/1808289073?i=1808289074",
+    "deezer": "https://www.deezer.com/track/3323089791"
+   },
+   {
+    "title": "NOCHE LOCA",
+    "album": "NOCHE LOCA - Single",
+    "year": "2023",
+    "released": "2023-09-05",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/7d/ff/2b/7dff2bd3-b4c3-690b-4342-942213d61c66/artwork.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/noche-loca/1705635014?i=1705635015",
+    "deezer": "https://www.deezer.com/track/2437950015"
+   },
+   {
+    "title": "OTRA VEZ",
+    "album": "OTRA VEZ - Single",
+    "year": "2023",
+    "released": "2023-03-10",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/7c/71/b4/7c71b49d-f520-5cdf-799c-14496ff3dd91/3499.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/us/album/otra-vez/1711962956?i=1711962960",
+    "deezer": "https://www.deezer.com/track/2178860107"
+   }
+  ],
+  "stri": [],
+  "ghb": [
+   {
+    "title": "No Les Da (Live)",
+    "album": "Eco Live At Black Mango (Live)",
+    "year": "2025",
+    "released": "2025-06-05",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d1/9d/7d/d19d7d0a-0d22-eda8-9a62-11509c6925a7/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/ca/album/no-les-da-live/1822286569?i=1822286763"
+   },
+   {
+    "title": "Martini (Live)",
+    "album": "Eco Live At Black Mango (Live)",
+    "year": "2025",
+    "released": "2025-06-05",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d1/9d/7d/d19d7d0a-0d22-eda8-9a62-11509c6925a7/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/ca/album/martini-live/1822286569?i=1822286752"
+   },
+   {
+    "title": "Tony",
+    "album": "Tony - Single",
+    "year": "2023",
+    "released": "2023-12-29",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/83/f0/13/83f01348-41d7-caea-fb09-07c4ce037dfb/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/ca/album/tony/1722267078?i=1722267079"
+   },
+   {
+    "title": "Ya No",
+    "album": "Ya No - Single",
+    "year": "2022",
+    "released": "2022-05-18",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/50/21/c5/5021c557-636e-2e26-e38a-20d9b02957c2/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/ca/album/ya-no/1623505830?i=1623505832"
+   },
+   {
+    "title": "Mareao",
+    "album": "Mareao - Single",
+    "year": "2021",
+    "released": "2021-07-28",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e8/37/1e/e8371e21-9fae-bbda-9fa9-217c25ea9e0c/0.jpg/400x400bb.jpg",
+    "apple": "https://music.apple.com/ca/album/mareao/1577826915?i=1577826917",
+    "deezer": "https://www.deezer.com/track/1442357542"
+   }
+  ]
+ }
+}

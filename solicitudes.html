@@ -21,6 +21,7 @@ form{display:grid;grid-template-columns:1fr 1fr;gap:17px}.field{display:flex;fle
 footer{border-top:1px solid var(--line);padding:22px 0 30px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:10px}
 @media(max-width:800px){.layout{grid-template-columns:1fr}.side{order:2}.intro{display:block}.intro p{margin-top:18px;max-width:540px}main{padding-top:44px}}
 @media(max-width:560px){.wrap{width:min(100% - 30px,1160px)}header{height:70px}.mark{width:34px;height:34px;font-size:21px}.brand{font-size:14px}.back{font-size:9px;padding:9px}.intro h1{font-size:clamp(42px,13vw,62px)}.form-top{flex-direction:column;gap:10px}form{grid-template-columns:1fr}.field.full,.actions,.result{grid-column:1}.actions .submit{width:100%;justify-content:space-between}}
+.svc-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}.svc{display:flex;align-items:center;gap:12px;border:1px solid rgba(255,255,255,.2);padding:13px 14px;cursor:pointer;font-size:14px;font-weight:600}.svc:hover{border-color:var(--orange)}.svc input{width:18px;height:18px;min-height:0;accent-color:var(--orange);flex:0 0 auto}.svc span{display:flex;justify-content:space-between;gap:10px;width:100%}.svc b{color:var(--orange);font-weight:700;white-space:nowrap}fieldset.field{border:0;padding:0;margin:0;min-width:0}.legend{margin-bottom:10px}.budget{display:flex;align-items:center;min-height:48px;padding:12px 13px;border:1px solid rgba(255,255,255,.2);font-size:22px;font-weight:800;letter-spacing:-.02em;color:var(--orange)}
 </style>
 </head>
 <body>
@@ -34,21 +35,19 @@ footer{border-top:1px solid var(--line);padding:22px 0 30px;display:flex;justify
 <div class="form-top"><div><h2 id="form-title">Empecemos por tu idea.</h2><p>Dejanos algunos datos para entender qué necesitás.</p></div><span class="step">01 / 03 · TU SOLICITUD</span></div>
 <div class="progress" aria-hidden="true"><i></i><i></i><i></i></div>
 <form id="demo-form">
-<div class="field"><label for="name">NOMBRE COMPLETO *</label><input id="name" name="name" autocomplete="name" placeholder="Tu nombre" required></div>
-<div class="field"><label for="email">EMAIL *</label><input id="email" name="email" type="email" autocomplete="email" placeholder="nombre@email.com" required></div>
+<div class="field"><label for="name">NOMBRE COMPLETO *</label><input id="name" name="name" autocomplete="name" placeholder="Nombre y apellido" required></div>
+<div class="field"><label for="email">EMAIL *</label><input id="email" name="email" type="email" autocomplete="email" placeholder="tu@email.com" required></div>
 <div class="field"><label for="phone">TELÉFONO / WHATSAPP</label><input id="phone" name="phone" autocomplete="tel" placeholder="+595 ..."></div>
 <div class="field"><label for="kind">¿QUÉ ESTÁS BUSCANDO? *</label><select id="kind" name="kind"><option value="service">Quiero contratar un servicio</option><option value="contact">Solo quiero que me contacten</option></select></div>
-<div class="field" id="service-field"><label for="service">SERVICIO DE INTERÉS *</label><select id="service" name="service"><option value="">Seleccionar servicio</option><option>Producción de beat</option><option>Producción completa de canción</option><option>Plan Esencial</option><option>Plan Pro</option><option>Plan Élite</option><option>Beat personalizado</option><option>Sesión de fotos</option><option>Hora de estudio</option><option>Videoclip / audiovisual</option><option>Booking / eventos</option><option>Otro</option></select></div>
+<fieldset class="field full" id="service-field"><legend class="legend">SERVICIOS DE INTERÉS *</legend><div class="svc-list" id="services"><label class="svc"><input type="checkbox" name="services" value="Plan Esencial" data-price="550000" data-group="plan"><span>Plan Esencial <b>Gs. 550.000</b></span></label><label class="svc"><input type="checkbox" name="services" value="Plan Pro" data-price="750000" data-group="plan"><span>Plan Pro <b>Gs. 750.000</b></span></label><label class="svc"><input type="checkbox" name="services" value="Plan Élite" data-price="900000" data-group="plan"><span>Plan Élite <b>Gs. 900.000</b></span></label><label class="svc"><input type="checkbox" name="services" value="Beat personalizado" data-price="200000"><span>Beat personalizado <b>Gs. 200.000</b></span></label><label class="svc"><input type="checkbox" name="services" value="Sesión de fotos" data-price="250000"><span>Sesión de fotos <b>Gs. 250.000</b></span></label><label class="svc"><input type="checkbox" name="services" value="Hora de estudio" data-price="50000"><span>Hora de estudio <b>Gs. 50.000</b></span></label><label class="svc"><input type="checkbox" name="services" value="Producción completa de canción" data-quote="1"><span>Producción completa de canción <b>A cotizar</b></span></label><label class="svc"><input type="checkbox" name="services" value="Videoclip / audiovisual" data-quote="1"><span>Videoclip / audiovisual <b>A cotizar</b></span></label><label class="svc"><input type="checkbox" name="services" value="Booking / eventos" data-quote="1"><span>Booking / eventos <b>A cotizar</b></span></label></div></fieldset>
 <div class="field"><label for="date">FECHA PREFERIDA</label><input id="date" type="date"><span class="help">Opcional · No confirma una reserva.</span></div>
-<div class="field"><label for="time">HORARIO PREFERIDO</label><input id="time" type="time"></div>
-<div class="field"><label for="budget">PRESUPUESTO ESTIMADO</label><input id="budget" placeholder="Ej. Gs. 500.000"></div>
-<div class="field full"><label for="details">CONTANOS SOBRE TU PROYECTO</label><textarea id="details" placeholder="¿Qué querés crear? Género, referencias, cantidad de canciones, idea audiovisual..."></textarea></div>
-<div class="field full"><label for="refs">ENLACES DE REFERENCIA</label><textarea id="refs" placeholder="Pegá enlaces de Drive, YouTube, Spotify u otros (uno por línea)"></textarea><span class="help">La carga directa de archivos se podrá incorporar en una siguiente etapa.</span></div>
+<div class="field"><label for="budget">PRESUPUESTO ESTIMADO</label><output id="budget" class="budget" for="services" aria-live="polite">Gs. 0</output><span class="help" id="budget-note">Se calcula según los servicios elegidos.</span></div>
+<div class="field full"><label for="details">CONTANOS SOBRE TU PROYECTO</label><textarea id="details" placeholder="Contanos tu idea en pocas palabras"></textarea></div>
+<div class="field full"><label for="refs">ENLACES DE REFERENCIA</label><textarea id="refs" placeholder="Un enlace por línea"></textarea><span class="help">La carga directa de archivos se podrá incorporar en una siguiente etapa.</span></div>
 <div class="actions"><button class="submit" type="submit">Probar formulario <span>↗</span></button><span>Vista de prueba · No se transmite ningún dato.</span></div>
 <div class="result" id="result" role="status" aria-live="polite" hidden></div>
 </form>
 </section>
-<aside class="side"><p class="eyebrow">ANTES DE EMPEZAR</p><h3>Tu proyecto, a tu manera.</h3><p>No hace falta tener todo definido. Podés contarnos una idea inicial y el equipo de ECO Studios podrá orientarte sobre el servicio adecuado.</p><hr><p><strong>¿Ya conocés nuestros servicios?</strong></p><p>Revisá los planes y precios orientativos antes de enviar tu consulta.</p><a href="precios.html">Ver planes y precios ↗</a><hr><p class="tiny">Las fechas y horarios indicados son preferencias. Una reserva solo queda confirmada después de la respuesta del equipo.</p></aside>
 </div>
 </main>
 <footer><span>© ECO Studios · Paraguay</span><a href="index.html#contacto">Contacto oficial ↗</a></footer>
@@ -56,10 +55,14 @@ footer{border-top:1px solid var(--line);padding:22px 0 30px;display:flex;justify
 <script src="site-config.js?v=20261026-contact-icons-v10" defer></script>
 <script>
 (function(){
-const kind=document.getElementById('kind'),wrap=document.getElementById('service-field'),service=document.getElementById('service'),form=document.getElementById('demo-form'),result=document.getElementById('result');
-function update(){const contact=kind.value==='contact';wrap.hidden=contact;service.required=!contact;}
-kind.addEventListener('change',update);update();
-form.addEventListener('submit',function(event){event.preventDefault();if(!form.reportValidity())return;const name=document.getElementById('name').value.trim();result.hidden=false;result.textContent='¡Gracias, '+name+'! La demostración funciona correctamente. En la versión final, este paso enviará la solicitud al equipo de ECO Studios. Por ahora, ningún dato fue enviado ni guardado.';result.scrollIntoView({behavior:'smooth',block:'nearest'});});
+const kind=document.getElementById('kind'),wrap=document.getElementById('service-field'),form=document.getElementById('demo-form'),result=document.getElementById('result'),budget=document.getElementById('budget'),note=document.getElementById('budget-note');
+const boxes=Array.from(document.querySelectorAll('#services input[type=checkbox]'));
+function fmt(n){return 'Gs. '+n.toLocaleString('es-PY');}
+function recalc(){let total=0,quote=0;boxes.forEach(function(b){if(!b.checked)return;if(b.dataset.price)total+=Number(b.dataset.price);else quote++;});budget.textContent=fmt(total);note.textContent=quote?'Más '+quote+' servicio'+(quote>1?'s':'')+' a cotizar.':'Se calcula según los servicios elegidos.';}
+boxes.forEach(function(b){b.addEventListener('change',function(){if(b.checked&&b.dataset.group){boxes.forEach(function(o){if(o!==b&&o.dataset.group===b.dataset.group)o.checked=false;});}recalc();});});
+function update(){const contact=kind.value==='contact';wrap.hidden=contact;if(contact){boxes.forEach(function(b){b.checked=false;});recalc();}}
+kind.addEventListener('change',update);update();recalc();
+form.addEventListener('submit',function(event){event.preventDefault();if(!form.reportValidity())return;if(kind.value==='service'&&!boxes.some(function(b){return b.checked;})){result.hidden=false;result.textContent='Elegí al menos un servicio para continuar.';return;}const name=document.getElementById('name').value.trim();result.hidden=false;result.textContent='¡Gracias, '+name+'! La demostración funciona correctamente. En la versión final, este paso enviará la solicitud al equipo de ECO Studios. Por ahora, ningún dato fue enviado ni guardado.';result.scrollIntoView({behavior:'smooth',block:'nearest'});});
 })();
 </script>
 </body>

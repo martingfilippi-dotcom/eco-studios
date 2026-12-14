@@ -117,20 +117,7 @@
     var meta=document.querySelector('meta[name="description"]');
     if(meta&&brand.seoDescription) meta.setAttribute('content',brand.seoDescription);
 
-    var eyebrow=document.querySelector('.hero-copy .eyebrow');
-    if(eyebrow&&hero.eyebrow){
-      var pulse=eyebrow.querySelector('.pulse');
-      eyebrow.textContent=hero.eyebrow;
-      if(pulse) eyebrow.prepend(pulse);
-    }
-    setHeading(document.querySelector('.hero-copy h1'),hero.titleLine1,hero.titleLine2);
-    setText(document.querySelector('.hero-lede'),hero.description);
-
-    var primary=document.querySelector('.hero-actions .button-orange');
-    if(primary){
-      primary.replaceChildren(document.createTextNode((hero.primaryLabel||'Conocé el colectivo').replace(/\s*[↗↘→↓↑]+\s*$/u,'')));
-      primary.href=safeHref(hero.primaryUrl,'#artistas');
-    }
+    // Título, descripción y botones del hero quedan fijados en index.html.
     var heroImage=safeAsset(hero.imageUrl);
     var heroImg=document.querySelector('.hero-art > img');
     if(heroImage&&heroImg) heroImg.src=heroImage;
@@ -185,21 +172,7 @@
     if(noteLink) noteLink.href=safeHref(music.noteUrl,'https://music.apple.com/us/album/eco-live-at-black-mango-live/1822286569');
 
     var audiovisual=cfg.audiovisual||{};
-    setKicker('#audiovisual .section-kicker',audiovisual);
-    setText(document.querySelector('.ov-intro .ov-eyebrow'),audiovisual.topline);
-    setHeading(document.querySelector('.ov-intro h2'),audiovisual.titleLine1,audiovisual.titleLine2);
-    setText(document.querySelector('.ov-intro p.large-copy'),audiovisual.lead);
-    var avParas=document.querySelectorAll('.ov-intro > p:not(.ov-eyebrow)');
-    if(avParas.length>1) setText(avParas[1],audiovisual.description);
-    var instagramLink=document.querySelector('.ov-actions .ov-instagram');
-    if(instagramLink){
-      var icon=instagramLink.querySelector('svg');
-      instagramLink.replaceChildren();
-      if(icon) instagramLink.appendChild(icon);
-      instagramLink.appendChild(document.createTextNode((audiovisual.instagramLabel||'Ver trabajos en Instagram').replace(/\s*[↗↘→↓↑]+\s*$/u,'')));
-      instagramLink.href=safeHref(audiovisual.instagramUrl,'https://www.instagram.com/ov.audiovisual/');
-    }
-    var avImages=document.querySelectorAll('.ov-mosaic .ov-work img');
+    var avImages=document.querySelectorAll('.ov-mosaic .ov-work img'); // la sección Audiovisual ahora está fija en index.html
     var avImg1=safeAsset(audiovisual.image1Url), avImg2=safeAsset(audiovisual.image2Url);
     if(avImages[0]&&avImg1) avImages[0].src=avImg1;
     if(avImages[1]&&avImg2) avImages[1].src=avImg2;
