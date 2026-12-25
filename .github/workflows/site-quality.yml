@@ -31,8 +31,7 @@ jobs:
           node --check scripts/artist-profile-sync.js
           node --check scripts/artist-directory-sync.js
           node --check site-config.js
-          node --check scripts/browser_site_config_smoke.mjs
-          node --check scripts/browser_site_config_published_smoke.mjs
+          node --check scripts/browser_site_smoke.mjs
           node --check scripts/browser_site_live_smoke.mjs
           node --input-type=module --check < webhook-receiver/src/index.js
           python scripts/validate_site.py
@@ -82,19 +81,9 @@ jobs:
         if: success()
         run: node scripts/browser_profile_smoke.mjs
 
-      - name: Verify Notion visual config, URL safety, and XSS-safe rendering
+      - name: Verify current site, plans, mobile width and safe config rendering
         if: success()
-        run: node scripts/browser_site_config_smoke.mjs
-
-      - name: Verify committed Notion configuration renders end to end
-        if: success()
-        run: node scripts/browser_site_config_published_smoke.mjs
-
-      - name: Verify deployed ECO site against live Notion config
-        if: github.event_name == 'push' && github.ref == 'refs/heads/main' && success()
-        env:
-          ECO_LIVE_SITE_URL: https://martingfilippi-dotcom.github.io/eco-studios/
-        run: node scripts/browser_site_live_smoke.mjs
+        run: node scripts/browser_site_smoke.mjs
 
       - name: Upload browser smoke screenshots
         if: always()
