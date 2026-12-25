@@ -39,6 +39,9 @@ async function open(pathname, siteConfig) {
 async function assertFits(page, label) {
   for (const width of [1365, 390]) {
     await page.setViewportSize({ width, height: 844 });
+    // La luz animada del Plan Élite tarda un instante en reubicarse al cambiar el ancho.
+    // Se espera a que se asiente; un desborde permanente igual falla abajo.
+    await page.waitForFunction(() => document.documentElement.scrollWidth <= innerWidth, null, { timeout: 3000 }).catch(() => {});
     const size = await page.evaluate(() => ({ viewport: innerWidth, document: document.documentElement.scrollWidth }));
     assert.ok(size.document <= size.viewport, label + " overflows horizontally: " + JSON.stringify(size));
     await page.screenshot({ path: path.join(artifacts, label + "-" + width + ".png"), fullPage: true });
