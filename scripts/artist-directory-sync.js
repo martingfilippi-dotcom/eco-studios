@@ -1,6 +1,6 @@
 (function () {
   "use strict";
-  var staticProfiles = new Set(["ascarza", "colki", "fedou", "ghb", "giobata", "lilmartincho", "lk", "stri"]);
+  var staticProfiles = new Set(["ascarza", "colki", "fedou", "giobata", "lilmartincho", "lk", "stri"]);
   var socialFields = [
     ["youtubeUrl", "YouTube"], ["spotifyUrl", "Spotify"], ["appleMusicUrl", "Apple Music"],
     ["instagramUrl", "Instagram"], ["tiktokUrl", "TikTok"], ["soundcloudUrl", "SoundCloud"],

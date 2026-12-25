@@ -31,7 +31,6 @@ ARTISTS = {
     "fedou": ("Fedou", 1671822733, "us"),
     "colki": ("Colki", 1664963478, "us"),
     "stri": ("Stri", 1658476025, "pa"),
-    "ghb": ("GHB", 1570162952, "ca"),
 }
 HIDE: dict[str, set[str]] = {}  # slug -> titulos (normalizados) a ocultar
 VARIANT = re.compile(r"sped up|slowed|a capella|acapella|instrumental|karaoke", re.I)  # versiones alternativas: no son temas aparte

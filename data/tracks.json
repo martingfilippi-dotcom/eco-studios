@@ -744,49 +744,6 @@
     "deezer": "https://www.deezer.com/track/2178860107"
    }
   ],
-  "stri": [],
-  "ghb": [
-   {
-    "title": "No Les Da (Live)",
-    "album": "Eco Live At Black Mango (Live)",
-    "year": "2025",
-    "released": "2025-06-05",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d1/9d/7d/d19d7d0a-0d22-eda8-9a62-11509c6925a7/0.jpg/400x400bb.jpg",
-    "apple": "https://music.apple.com/ca/album/no-les-da-live/1822286569?i=1822286763"
-   },
-   {
-    "title": "Martini (Live)",
-    "album": "Eco Live At Black Mango (Live)",
-    "year": "2025",
-    "released": "2025-06-05",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d1/9d/7d/d19d7d0a-0d22-eda8-9a62-11509c6925a7/0.jpg/400x400bb.jpg",
-    "apple": "https://music.apple.com/ca/album/martini-live/1822286569?i=1822286752"
-   },
-   {
-    "title": "Tony",
-    "album": "Tony - Single",
-    "year": "2023",
-    "released": "2023-12-29",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/83/f0/13/83f01348-41d7-caea-fb09-07c4ce037dfb/0.jpg/400x400bb.jpg",
-    "apple": "https://music.apple.com/ca/album/tony/1722267078?i=1722267079"
-   },
-   {
-    "title": "Ya No",
-    "album": "Ya No - Single",
-    "year": "2022",
-    "released": "2022-05-18",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/50/21/c5/5021c557-636e-2e26-e38a-20d9b02957c2/0.jpg/400x400bb.jpg",
-    "apple": "https://music.apple.com/ca/album/ya-no/1623505830?i=1623505832"
-   },
-   {
-    "title": "Mareao",
-    "album": "Mareao - Single",
-    "year": "2021",
-    "released": "2021-07-28",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e8/37/1e/e8371e21-9fae-bbda-9fa9-217c25ea9e0c/0.jpg/400x400bb.jpg",
-    "apple": "https://music.apple.com/ca/album/mareao/1577826915?i=1577826917",
-    "deezer": "https://www.deezer.com/track/1442357542"
-   }
-  ]
+  "stri": []
  }
 }

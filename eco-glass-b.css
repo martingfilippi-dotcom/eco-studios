@@ -36,3 +36,21 @@ html .artist-page .player iframe{border-radius:10px!important}
 html .artist-page .social,html .artist-page .player-actions a,html .artist-page .player-actions button{border-radius:14px!important;border-color:rgba(255,255,255,.18)!important;background:linear-gradient(145deg,rgba(255,255,255,.08),rgba(255,255,255,.02))!important}
 html .artist-page .social:hover,html .artist-page .player-actions a:hover,html .artist-page .player-actions button:hover{border-color:#D35D2A!important;box-shadow:0 8px 22px rgba(211,93,42,.22)}
 @media (hover:none){html body .artist-directory .directory-card{border-color:color-mix(in srgb,var(--tone) 55%,transparent)!important}}
+
+/* LILMARTINCHO: verde lima propio */
+html body .artist-grid .artist-card:has(a[href*="lilmartincho/"]),html body .directory-grid .directory-card[href*="lilmartincho/"]{--tone:#A6FF00}
+@media (hover:none),(max-width:640px){html body .artist-grid .artist-card:has(a[href*="lilmartincho/"]),html body .artist-directory .directory-card[href*="lilmartincho/"]{border-color:#A6FF00!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 0 16px rgba(166,255,0,.35)}}
+
+/* Teléfono: dos columnas tipo póster, con nombre y redes sobre una franja de vidrio */
+@media (max-width:640px){
+  html body .artist-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  html body .artist-grid .artist-card{display:grid;padding:0;overflow:hidden;border-radius:20px!important;border-color:color-mix(in srgb,var(--tone) 75%,transparent)!important}
+  html body .artist-grid .artist-card>.artist-photo,html body .artist-grid .artist-card>.artist-meta{grid-area:1/1;min-width:0}
+  html body .artist-grid .artist-card>.artist-photo{aspect-ratio:3/4.5;border-radius:0}
+  html body .artist-grid .artist-photo img{width:100%;height:100%;object-fit:cover;filter:saturate(.95)}
+  html body .artist-grid .artist-card>.artist-meta{align-self:end;position:relative;z-index:4;display:flex;flex-direction:column;align-items:stretch;gap:7px;margin:5px;padding:8px 4px;border:1px solid rgba(255,255,255,.16);border-radius:15px;background:rgba(10,10,10,.55);-webkit-backdrop-filter:blur(14px) saturate(140%);backdrop-filter:blur(14px) saturate(140%)}
+  html body .artist-grid .artist-meta h3{font-size:13px;margin:0;text-align:center;text-shadow:0 1px 4px rgba(0,0,0,.6)}
+  html body .artist-grid .artist-platforms,html body .artist-grid .artist-socials{display:flex;flex-direction:row;flex-wrap:wrap;justify-content:center;gap:3px;margin:0;min-height:0}
+  html body .artist-grid .artist-social-link,html body .artist-grid .artist-platform-link{width:29px;height:29px;border-radius:50%}
+  html body .artist-grid .artist-social-link svg,html body .artist-grid .artist-platform-link svg{width:15px;height:15px}
+}
