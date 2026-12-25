@@ -1,0 +1,10 @@
+/* ETAPA D — brillo suave en los botones principales. Para quitarla: borrar este archivo y sus <link>. */
+html body .cta .button-orange,html body .actions .submit{position:relative;overflow:hidden;isolation:isolate;border-radius:14px!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 4px 16px rgba(211,93,42,.22);animation:eco-breathe 3.6s ease-in-out infinite;transition:transform .2s,box-shadow .3s}
+@keyframes eco-breathe{50%{box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 6px 24px rgba(211,93,42,.40)}}
+/* Reflejo que cruza el botón al pasar el mouse o enfocarlo */
+html body .cta .button-orange::after,html body .actions .submit::after{content:'';position:absolute;top:0;bottom:0;left:-45%;width:35%;pointer-events:none;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-18deg);transition:left .55s ease}
+html body .cta .button-orange:hover::after,html body .cta .button-orange:focus-visible::after,html body .actions .submit:hover::after,html body .actions .submit:focus-visible::after{left:115%}
+html body .cta .button-orange:hover,html body .actions .submit:hover{transform:translateY(-2px)}
+html body .actions .submit[hidden]{display:none}
+html body .actions .submit:disabled{animation:none;box-shadow:none}
+@media (prefers-reduced-motion:reduce){html body .cta .button-orange,html body .actions .submit{animation:none;transition:none}html body .cta .button-orange::after,html body .actions .submit::after{display:none}}
