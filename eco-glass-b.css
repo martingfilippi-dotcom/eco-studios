@@ -1,0 +1,38 @@
+/* ETAPA B — artistas. Vidrio y contorno que se ilumina. Para quitarla: borrar este archivo y sus <link>. */
+.artist-card,.directory-card{--tone:#E5731C}
+.artist-card:nth-child(3n+2),.directory-card:nth-child(3n+2){--tone:#E0A526}
+.artist-card:nth-child(3n),.directory-card:nth-child(3n){--tone:#A98BF0}
+
+.artist-card,.directory-card{border:1.5px solid rgba(255,255,255,.14)!important;border-radius:18px!important;background:linear-gradient(145deg,rgba(255,255,255,.07),rgba(255,255,255,.02))!important;-webkit-backdrop-filter:blur(16px) saturate(130%);backdrop-filter:blur(16px) saturate(130%);box-shadow:inset 0 1px 0 rgba(255,255,255,.08);transition:transform .25s,border-color .35s,box-shadow .35s}
+.artist-card{padding:8px}
+.artist-card .artist-photo{border-radius:12px;overflow:hidden}
+.directory-card{overflow:hidden}
+.artist-card:hover,.artist-card:focus-within,.directory-card:hover,.directory-card:focus-visible{transform:translateY(-3px);border-color:var(--tone)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 0 0 1px color-mix(in srgb,var(--tone) 45%,transparent),0 8px 26px color-mix(in srgb,var(--tone) 24%,transparent)}
+/* En pantallas táctiles no hay mouse: el contorno queda suavemente teñido */
+@media (hover:none){.artist-card,.directory-card{border-color:color-mix(in srgb,var(--tone) 55%,transparent)!important}}
+
+/* Luz suave de fondo para que el vidrio se note */
+.artist-directory,.artist-shell{position:relative;isolation:isolate}
+.artist-directory::before,.artist-shell::before{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none;filter:blur(30px);background:radial-gradient(circle 340px at 18% 14%,rgba(229,115,28,.20),transparent 80%),radial-gradient(circle 360px at 82% 40%,rgba(169,139,240,.18),transparent 80%),radial-gradient(circle 300px at 30% 78%,rgba(224,165,38,.13),transparent 80%)}
+
+/* Página de cada artista */
+.artist-shell .social,.artist-shell .player,.artist-shell .track{border:1.5px solid rgba(255,255,255,.15);background:linear-gradient(145deg,rgba(255,255,255,.07),rgba(255,255,255,.02));-webkit-backdrop-filter:blur(16px) saturate(130%);backdrop-filter:blur(16px) saturate(130%);box-shadow:inset 0 1px 0 rgba(255,255,255,.08)}
+.artist-shell .social{border-radius:14px}
+.artist-shell .player{border-radius:18px}
+.artist-shell .portrait{border-radius:18px}
+.artist-shell .track{padding:8px;border-radius:16px;transition:transform .2s,border-color .3s,box-shadow .3s}
+.artist-shell .track img{border-radius:10px;border-color:transparent}
+.artist-shell .track:hover,.artist-shell .track:focus-visible{transform:translateY(-3px);border-color:#D35D2A;box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 8px 24px rgba(211,93,42,.24)}
+.artist-shell .track:hover img,.artist-shell .track:focus-visible img{transform:none}
+
+@media (prefers-reduced-motion:reduce){.artist-card,.directory-card,.artist-shell .track{transition:none}}
+
+/* styles.css fuerza esquinas rectas, borde y fondo con !important en estas páginas: aquí se le gana en prioridad */
+html body .artist-directory .directory-card{border-radius:18px!important;border-color:rgba(255,255,255,.14)!important;background:linear-gradient(145deg,rgba(255,255,255,.07),rgba(255,255,255,.02))!important}
+html body .artist-directory .directory-card:hover,html body .artist-directory .directory-card:focus-visible{border-color:var(--tone)!important}
+html .artist-page .portrait{border-radius:18px!important}
+html .artist-page .player{border-radius:18px!important;border-color:rgba(255,255,255,.15)!important;background:linear-gradient(145deg,rgba(255,255,255,.07),rgba(255,255,255,.02))!important}
+html .artist-page .player iframe{border-radius:10px!important}
+html .artist-page .social,html .artist-page .player-actions a,html .artist-page .player-actions button{border-radius:14px!important;border-color:rgba(255,255,255,.18)!important;background:linear-gradient(145deg,rgba(255,255,255,.08),rgba(255,255,255,.02))!important}
+html .artist-page .social:hover,html .artist-page .player-actions a:hover,html .artist-page .player-actions button:hover{border-color:#D35D2A!important;box-shadow:0 8px 22px rgba(211,93,42,.22)}
+@media (hover:none){html body .artist-directory .directory-card{border-color:color-mix(in srgb,var(--tone) 55%,transparent)!important}}
