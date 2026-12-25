@@ -207,8 +207,8 @@ def main():
         "history": {
             "eyebrow": safe_text(p.get("Historia · etiqueta"), "EL PROYECTO", 100),
             "kicker": safe_text(p.get("Historia · microetiqueta"), "DE UNA IDEA A UN MOVIMIENTO", 120),
-            "titleLine1": safe_text(p.get("Historia · título primera línea"), "El arte nos conecta.", 180),
-            "titleLine2": safe_text(p.get("Historia · título segunda línea"), "El eco nos reúne.", 180),
+            "titleLine1": safe_text(p.get("Historia · título primera línea"), "Un estudio independiente.", 180),
+            "titleLine2": safe_text(p.get("Historia · título segunda línea"), "Hecho entre amigos.", 180),
             "body1": safe_text(p.get("Historia · texto principal"), "ECO Studios es una plataforma creativa que conecta artistas, música, producción y cultura audiovisual.", 700),
             "body2": safe_text(p.get("Historia · texto secundario"), "Nació de la amistad, de hacer cosas juntos y de la convicción de que cada artista puede tener su propio sonido dentro de una identidad compartida. No se trata de sonar igual: se trata de crear en comunidad y hacer que cada obra llegue más lejos.", 900),
             "origin": safe_text(p.get("Historia · texto de origen"), "La idea del nombre ECO, según la historia compartida por el equipo, apareció en un sueño de Ascarza. Una imagen sencilla para algo que sigue creciendo: lo que creamos resuena en los demás.", 700),
@@ -223,8 +223,8 @@ def main():
         "artists": {
             "eyebrow": safe_text(p.get("Artistas · etiqueta"), "EL ROSTER", 100),
             "kicker": safe_text(p.get("Artistas · microetiqueta"), "", 120),
-            "titleLine1": safe_text(p.get("Artistas · título primera línea"), "Distintas voces.", 180),
-            "titleLine2": safe_text(p.get("Artistas · título segunda línea"), "Un mismo eco.", 180),
+            "titleLine1": safe_text(p.get("Artistas · título primera línea"), "Artistas", 180),
+            "titleLine2": safe_text(p.get("Artistas · título segunda línea"), "asociados.", 180),
             "description": safe_text(p.get("Artistas · descripción"), "Descubrí a las personas que forman parte de la escena ECO. Los enlaces de escucha llevan a páginas musicales verificadas o a lanzamientos colectivos donde participan.", 650),
             "directoryLabel": safe_text(p.get("Artistas · enlace directorio"), "Explorar todos los perfiles ↗", 120),
         },
